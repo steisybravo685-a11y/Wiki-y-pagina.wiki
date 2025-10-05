@@ -25,4 +25,4 @@ Estructura adaptable (responsive design)
 GitHub Pages como hosting gratuito  
 Navegación:
 👉 [Inicio](https://github.com/steisybravo685-a11y/Wiki-y-pagina/wiki/Inicio)
- |  [Guía de Usuario](https://github.com/steisybravo685-a11y/Wiki-y-pagina/wiki/Guía de Usuario)
+ |  [Guia](https://github.com/steisybravo685-a11y/Wiki-y-pagina/wiki/Guia)
