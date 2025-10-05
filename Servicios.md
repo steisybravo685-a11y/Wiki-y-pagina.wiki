@@ -1,4 +1,3 @@
-🖌️ Página 2: Servicios
 💡 Descripción de Servicios
 
 CreativeDesign Studio ofrece distintos tipos de servicios visuales:
